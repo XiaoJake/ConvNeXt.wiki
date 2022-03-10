@@ -1,0 +1,7 @@
+https://mp.weixin.qq.com/s?__biz=MzUxNjcxMjQxNg==&mid=2247540669&idx=2&sn=22a67b59b8382e8875a62a053abb4eaf&chksm=f9a12d32ced6a4243ae75de3394deef68abe486442773594e22f0906c373da57ad7ca1567808&mpshare=1&scene=1&srcid=0310oyjdZioGKnguSHmCg1On&sharer_sharetime=1646880801150&sharer_shareid=040ce859203a3ad6dcf8281210787564&version=4.0.0.6023&platform=win#rd
+
+超越Transformer！FAIR重新设计纯卷积架构：ConvNeXt
+
+ViT伴随着视觉的“20年代”咆哮而来，迅速的碾压了ConvNet成为主流的研究方向。然而，当应用于广义CV任务(如目标检测、语义分割)时，常规的ViT面临着极大挑战。因此，分层Transformer(如Swin Transformer)重新引入了ConvNet先验信息，使得Transformer成实际可行的骨干网络并在不同视觉任务上取得了非凡的性能。然而，这种混合方法的有效性仍然很大程度上归根于Transformer的内在优越性，而非卷积固有归纳偏置。
+
+本文对该设计空间进行了重新审视并测试了ConvNet所能达到的极限。我们将标准卷积朝ViT的设计方向进行逐步“现代化”调整，并发现了几种影响性能的关键成分。由于该探索是纯ConvNet架构，故将其称之为ConvNeXt。完全标准ConvNet模块构建的ConvNeXt取得了优于Transformer的精度87.8%，在COCO检测与ADE20K分割任务上超越了SwinTransformer，同时保持了ConvNet的简单性与高效性。
